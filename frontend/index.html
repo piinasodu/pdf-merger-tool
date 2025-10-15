@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Merger Tool</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div class="container">
+        <h1>PDF Merger Tool</h1>
+        <p class="subtitle">Combine multiple PDFs into a single document</p>
+
+        <!-- Upload Area -->
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-icon">upload here </div>
+            <div class="upload-text">Drag & drop PDF files here</div>
+            <div class="upload-hint">or click to browse</div>
+            <input type="file" id="fileInput" accept=".pdf" multiple>
+        </div>
+
+        <!-- Message Display -->
+        <div class="message" id="message"></div>
+
+        <!-- File List -->
+        <div class="empty-state active" id="emptyState">
+            No files selected yet
+        </div>
+        <div class="file-list" id="fileList"></div>
+
+        <!-- Loading Animation -->
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <div class="loader-text">Merging your PDFs...</div>
+        </div>
+
+        <!-- Merge Button -->
+        <button class="merge-btn" id="mergeBtn" disabled>
+            Merge PDFs
+        </button>
+    </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
